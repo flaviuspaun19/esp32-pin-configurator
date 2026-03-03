@@ -29,12 +29,17 @@ build/
 *.map
 .arduino15/
 
-# 3D / CAD Backups
+# 3D / CAD Backups / Large Files
 *.blend1
 *.blend2
 *.FCStd1
 *.bak
 *.lck
+*.iges
+*.step
+*.obj
+*.dwg
+*.FCStd
 
 # Python (if any)
 __pycache__/
