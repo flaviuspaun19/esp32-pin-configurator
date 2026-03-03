@@ -1,0 +1,44 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs / Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Arduino
+build/
+*.elf
+*.bin
+*.hex
+*.map
+.arduino15/
+
+# 3D / CAD Backups
+*.blend1
+*.blend2
+*.FCStd1
+*.bak
+*.lck
+
+# Python (if any)
+__pycache__/
+*.pyc
+
+# Vite / Build Output
+esp32 proj/dist/
